@@ -1,0 +1,82 @@
+body {
+   font-family: "Segoe UI", "Inter", Arial, sans-serif;
+   padding: 20px;
+   max-width: 900px;
+   margin: auto;
+   /* Background image */
+   background:
+       linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.9)),
+       url(https://dundeeandangus.ac.uk/media/4431/gardyne-campus.jpg);
+   background-size: cover;
+   background-position: center;
+   background-attachment: fixed;
+}
+
+h1, h2 {
+   color: black;
+}
+nav {
+   margin-bottom: 15px;
+}
+nav a {
+   text-decoration: none;
+}
+nav button {
+   background-color: purple;
+   color: white;
+   border: none;
+   padding: 10px 14px;
+   margin-right: 8px;
+   border-radius: 6px;
+   cursor: pointer;
+}
+nav button:hover {
+   background-color: #dddddd;
+}
+input {
+   padding: 8px;
+   margin-top: 10px;
+   margin-bottom: 10px;
+   width: 220px;
+}
+button {
+   padding: 8px 12px;
+}
+#welcomeBox,
+#supportInfo {
+   margin-top: 15px;
+   font-weight: bold;
+}
+img {
+   max-width: 100%;
+   margin-top: 15px;
+   border-radius: 6px;
+}
+
+iframe {
+	width: 100%;
+	max-width: 600px;
+	height: 315px;
+	margin-top: 15px;
+	border-radius: 6px;
+}
+
+select {
+	padding: 8px;
+	margin-top: 5px;
+}
+
+textarea {
+   padding: 8px;
+   margin-top: 5px;
+   margin-bottom: 10px;
+   width: 300px;
+   max-width: 100%;
+}
+
+#campusMap {
+	width: 100%;
+	max-width: 600px;
+	margin-top: 15px;
+	border-radius: 8px;
+}

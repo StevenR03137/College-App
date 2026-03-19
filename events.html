@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dundee & Angus College App - Events</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Dundee & Angus College App</h1>
+<nav>
+<a href="index.html"><button>Home</button></a>
+<a href="events.html"><button>Events</button></a>
+<a href="support.html"><button>Student Support</button></a>
+<a href="contact.html"><button>Contact</button></a>
+</nav>
+<hr>
+<h2>Events</h2>
+<p>Open Day - 15 June</p>
+<p>Student Careers Fair - 20 June</p>
+<p>Computing Workshop - 25 June</p>
+<h3>Register for an Event</h3>
+<label>Full Name:</label><br>
+<input type="text" id="fullName"><br>
+<label>Email Address:</label><br>
+<input type="email" id="email"><br>
+<label>Select Event:</label><br>
+<select id="eventSelect">
+<option value="">-- Choose an event --</option>
+<option value="Open Day">Open Day</option>
+<option value="Careers Fair">Careers Fair</option>
+<option value="Computing Workshop">Computing Workshop</option>
+</select><br><br>
+<button onclick="registerEvent()">Register</button>
+<p id="confirmationMessage"></p>
+<script src="script.js"></script>
+</body>
+</html>
